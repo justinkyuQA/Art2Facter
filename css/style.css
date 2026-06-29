@@ -1,0 +1,42 @@
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:system-ui,sans-serif;
+background:#fff4ea;
+color:#2a1d18;
+padding:18px;
+}
+.workspace{
+max-width:520px;
+margin:auto;
+}
+h1{
+margin:0 0 6px;
+font-size:2rem;
+}
+p{
+margin:0 0 16px;
+opacity:.75;
+}
+input,button{
+width:100%;
+padding:15px;
+border-radius:14px;
+border:0;
+font-size:1rem;
+margin:10px 0;
+}
+button{
+background:#d62828;
+color:white;
+font-weight:800;
+}
+canvas{
+width:100%;
+height:auto;
+background:white;
+border-radius:24px;
+box-shadow:0 18px 45px rgba(0,0,0,.2);
+display:block;
+margin-top:16px;
+}
